@@ -1,0 +1,19 @@
+<suite name="AutomationSuite" parallel="tests" thread-count="2">
+    
+<!--    <test name="chromeRun">-->
+<!--        <parameter name="browser" value="chrome">-->
+<!--            <classes>-->
+<!--                <class name="tests.LoginTest"/>-->
+<!--            </classes>-->
+<!--        </parameter>-->
+<!--    </test>-->
+    
+    <test name="firefoxRun">
+        <parameter name="browser" value="firefox">
+            <classes>
+                <class name="tests.LoginTest"/>
+            </classes>
+        </parameter>
+    </test>
+    
+</suite>
