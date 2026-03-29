@@ -4,6 +4,7 @@ import listeners.TestListener;
 import org.testng.Assert;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Listeners;
+import org.testng.annotations.Optional;
 import org.testng.annotations.Test;
 import pages.LoginPage;
 import utils.DriverManager;
@@ -45,7 +46,8 @@ public class LoginTest extends tests.BaseTest{
         Assert.assertTrue(message.contains("Your username is invalid!"));
     }
 
-    @Test(dataProvider = "LoginTest")
+
+    @Test(dataProvider = "LoginTest" , description = "Verify valid test login")
     public void validTest(Map<String,String> data){
         LoginPage lp = new LoginPage();
         lp.openLoginPage();
